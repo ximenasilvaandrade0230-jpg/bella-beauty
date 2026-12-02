@@ -1,4 +1,4 @@
-const API = "../api/";
+const API = "https://miraculousximena.atwebpages.com/bella-beauty/api/";
 
 const form = document.getElementById("formProducto");
 const tabla = document.getElementById("tablaProductos");
