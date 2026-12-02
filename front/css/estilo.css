@@ -1,0 +1,157 @@
+body {
+    background: linear-gradient(135deg, #fff0f5, #f8c8dc);
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: #793d59;
+}
+
+/* ENCABEZADO */
+
+header {
+    background: #e9a0bd;
+    color: white;
+    border-radius: 0 0 35px 35px;
+}
+
+h1 {
+    font-family: Georgia, serif;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+h3 {
+    color: #bd5985;
+    font-family: Georgia, serif;
+}
+
+/* TARJETAS */
+
+.card {
+    background: #fffafd;
+    color: #793d59;
+    border: 1px solid #f3b9d1;
+    border-radius: 20px;
+    box-shadow: 0 5px 15px #c77c9d30;
+}
+
+/* FORMULARIO */
+
+label {
+    color: #793d59 !important;
+    font-weight: bold;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.form-control,
+.form-select {
+    background-color: white !important;
+    color: #793d59 !important;
+    border: 1px solid #e9b1ca;
+    border-radius: 10px;
+    padding: 10px;
+    width: 100%;
+}
+
+.form-control::placeholder {
+    color: #b98ba0;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #d875a4;
+    box-shadow: 0 0 5px #e9a0bd;
+    outline: none;
+}
+
+.form-select option {
+    color: #793d59;
+    background-color: white;
+}
+
+/* BOTON GUARDAR */
+
+.btn-rosa {
+    background: #d875a4;
+    color: white;
+    border-radius: 12px;
+    padding: 12px;
+    font-weight: bold;
+}
+
+.btn-rosa:hover {
+    background: #bd5985;
+    color: white;
+}
+
+/* TABLA DE PRODUCTOS */
+
+.table {
+    color: #793d59 !important;
+    --bs-table-color: #793d59;
+    --bs-table-bg: transparent;
+    --bs-table-hover-color: #793d59;
+    --bs-table-hover-bg: #fce4ec;
+}
+
+.table thead th {
+    background: #f5c4d9;
+    color: #793d59 !important;
+}
+
+.table td {
+    color: #793d59 !important;
+    vertical-align: middle;
+    background-color: #fffafd;
+}
+
+.table-hover tbody tr:hover td {
+    background-color: #fce4ec;
+}
+
+/* BOTONES DE ACCIONES */
+
+.btn-warning {
+    background: #e9a0bd;
+    border-color: #e9a0bd;
+    color: white;
+    border-radius: 8px;
+}
+
+.btn-danger {
+    background: #d65a80;
+    border-color: #d65a80;
+    color: white;
+    border-radius: 8px;
+}
+
+.btn-secondary {
+    border-radius: 12px;
+}
+
+/* PIE DE PAGINA */
+
+footer {
+    color: #a64d76;
+    font-weight: bold;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 576px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    h3 {
+        font-size: 23px;
+    }
+
+    .card {
+        padding: 15px !important;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+}
